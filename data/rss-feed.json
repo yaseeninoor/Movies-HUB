@@ -1,6 +1,6 @@
 {
   "source": "",
-  "updatedAt": "2026-12-17T05:52:40.663217+00:00",
+  "updatedAt": "2026-12-17T13:05:39.527648+00:00",
   "items": [],
   "status": "unavailable",
   "message": "Feed could not be refreshed (ValueError). Check RSS_FEED_URL and source availability."
